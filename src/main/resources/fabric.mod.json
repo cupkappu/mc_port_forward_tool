@@ -10,7 +10,7 @@
   "contact": {
     "homepage": "https://github.com/kifuko/mc-transport-dialer"
   },
-  "license": "MIT",
+  "license": ["LicenseRef-MITNC-1.0", "MIT", "Apache-2.0"],
   "environment": "*",
   "entrypoints": {
     "client": [
