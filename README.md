@@ -119,3 +119,10 @@ guide to installing into real Minecraft.
 
 See [docs/mvp-acceptance-checklist.md](docs/mvp-acceptance-checklist.md) for
 the PRD Section 13 pass/fail evidence rows.
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+This project's original work is licensed under [MITNC-1.0](LICENSE) — © 2026 kifuko.
+Third-party components listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (KCP implementation and Gradle wrapper) are excluded and remain under their upstream licenses.
